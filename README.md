@@ -24,7 +24,7 @@
 
 ### Availability
 
-**Public beta** · [Windows 202 · EXE](https://github.com/panizzaaaaa/Rheo/releases/download/beta-android199-windows202/Rheo-202-Windows-x64.exe) · [Android 199 · APK](https://github.com/panizzaaaaa/Rheo/releases/download/beta-android199-windows202/Rheo-199-Android.apk) · [SHA-256](https://github.com/panizzaaaaa/Rheo/releases/tag/beta-android199-windows202)
+**Public beta** · [Windows 202 · EXE](https://github.com/panizzaaaaa/Rheo/releases/download/beta-android203-windows202/Rheo-202-Windows-x64.exe) · [Android 203 · APK](https://github.com/panizzaaaaa/Rheo/releases/download/beta-android203-windows202/Rheo-203-Android.apk) · [SHA-256](https://github.com/panizzaaaaa/Rheo/releases/tag/beta-android203-windows202)
 
 The Windows x64 installer has no Authenticode signature. The Android APK is distributed directly outside Google Play. Use a trusted local network and back up your projects before updating. Linux and iPhone versions are in development.
 
@@ -42,7 +42,7 @@ The Windows x64 installer has no Authenticode signature. The Android APK is dist
 
 Le Hub Windows affiche les températures, la mémoire, la charge du processeur et de la carte graphique ainsi que la vitesse des ventilateurs compatibles. Studio permet de choisir les indicateurs et leur disposition. Sur Android, le tableau de bord se consulte en mode portrait ou paysage après appairage sur le même réseau local.
 
-**Bêta publique** · [Windows 202 · EXE](https://github.com/panizzaaaaa/Rheo/releases/download/beta-android199-windows202/Rheo-202-Windows-x64.exe) · [Android 199 · APK](https://github.com/panizzaaaaa/Rheo/releases/download/beta-android199-windows202/Rheo-199-Android.apk) · [SHA-256](https://github.com/panizzaaaaa/Rheo/releases/tag/beta-android199-windows202)
+**Bêta publique** · [Windows 202 · EXE](https://github.com/panizzaaaaa/Rheo/releases/download/beta-android203-windows202/Rheo-202-Windows-x64.exe) · [Android 203 · APK](https://github.com/panizzaaaaa/Rheo/releases/download/beta-android203-windows202/Rheo-203-Android.apk) · [SHA-256](https://github.com/panizzaaaaa/Rheo/releases/tag/beta-android203-windows202)
 
 L’installateur Windows x64 est sans signature Authenticode. L’APK Android est distribué hors Google Play. Utilisez un réseau local de confiance et sauvegardez vos projets avant la mise à jour. Les versions Linux et iPhone sont en développement.
 
