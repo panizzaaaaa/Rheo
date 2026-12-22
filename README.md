@@ -2,7 +2,7 @@
 
 **A PC dashboard on your Android screen.** Keep an eye on temperatures, fan speeds and system load while the main display stays available for games, creative work or everyday tasks.
 
-[Product overview](https://uniitt.com/rheo/en/) · [Présentation en français](https://uniitt.com/rheo/) · [Beta and feedback](#tester-forum) · [Français](#français)
+[Product overview](https://uniitt.com/rheo/en/) · [Présentation en français](https://uniitt.com/rheo/) · [Tester forum](#tester-forum) · [Français](#français)
 
 ![Rheo PC Hub on Windows](https://uniitt.com/rheo/hub187-en.png)
 
@@ -24,9 +24,9 @@
 
 ### Availability
 
-**Public beta** · [Windows 202 · EXE](https://github.com/panizzaaaaa/Rheo/releases/download/beta-android203-windows202/Rheo-202-Windows-x64.exe) · [Android 203 · APK](https://github.com/panizzaaaaa/Rheo/releases/download/beta-android203-windows202/Rheo-203-Android.apk) · [SHA-256](https://github.com/panizzaaaaa/Rheo/releases/tag/beta-android203-windows202)
+**Rheo 204** · [Account and plans](https://uniitt.com/rheo/en/#formules) · [Windows 204 · EXE](https://github.com/panizzaaaaa/Rheo/releases/download/rheo-204/Rheo-204-Windows-x64.exe) · [Android 204 · APK](https://github.com/panizzaaaaa/Rheo/releases/download/rheo-204/Rheo-204-Android.apk) · [SHA-256](https://github.com/panizzaaaaa/Rheo/releases/tag/rheo-204)
 
-The Windows x64 installer has no Authenticode signature. The Android APK is distributed directly outside Google Play. Use a trusted local network and back up your projects before updating. Linux and iPhone versions are in development.
+The Windows x64 installer has no Authenticode signature. The signed Android APK (1.0.2-beta204) is distributed directly outside Google Play. Use a trusted local network and back up your projects before updating. Linux and iPhone versions are in development.
 
 ### Tester forum
 
@@ -42,9 +42,9 @@ The Windows x64 installer has no Authenticode signature. The Android APK is dist
 
 Le Hub Windows affiche les températures, la mémoire, la charge du processeur et de la carte graphique ainsi que la vitesse des ventilateurs compatibles. Studio permet de choisir les indicateurs et leur disposition. Sur Android, le tableau de bord se consulte en mode portrait ou paysage après appairage sur le même réseau local.
 
-**Bêta publique** · [Windows 202 · EXE](https://github.com/panizzaaaaa/Rheo/releases/download/beta-android203-windows202/Rheo-202-Windows-x64.exe) · [Android 203 · APK](https://github.com/panizzaaaaa/Rheo/releases/download/beta-android203-windows202/Rheo-203-Android.apk) · [SHA-256](https://github.com/panizzaaaaa/Rheo/releases/tag/beta-android203-windows202)
+**Rheo 204** · [Compte et formules](https://uniitt.com/rheo/#formules) · [Windows 204 · EXE](https://github.com/panizzaaaaa/Rheo/releases/download/rheo-204/Rheo-204-Windows-x64.exe) · [Android 204 · APK](https://github.com/panizzaaaaa/Rheo/releases/download/rheo-204/Rheo-204-Android.apk) · [SHA-256](https://github.com/panizzaaaaa/Rheo/releases/tag/rheo-204)
 
-L’installateur Windows x64 est sans signature Authenticode. L’APK Android est distribué hors Google Play. Utilisez un réseau local de confiance et sauvegardez vos projets avant la mise à jour. Les versions Linux et iPhone sont en développement.
+L’installateur Windows x64 est sans signature Authenticode. L’APK Android signé (1.0.2-beta204) est distribué hors Google Play. Utilisez un réseau local de confiance et sauvegardez vos projets avant la mise à jour. Les versions Linux et iPhone sont en développement.
 
 **Forum des testeurs · 20 places.** Jeux, création, bureautique ou usage quotidien, tous les profils sont bienvenus. Une licence Rheo Pro à vie est offerte aux participants retenus qui réalisent le test et partagent un retour, même critique. Aucun achat ni avis public requis.
 
