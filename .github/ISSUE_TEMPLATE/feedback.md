@@ -1,12 +1,12 @@
 ---
-name: Rhéo feedback / Retour Rhéo
+name: Rheo feedback / Retour Rheo
 about: Report a bug or suggest an improvement / Problème ou proposition
-title: "[Rhéo] "
+title: "[Rheo] "
 ---
 
 **Windows and Android versions / Versions Windows et Android**
 
-**Rhéo build / Version de Rhéo**
+**Rheo build / Version de Rheo**
 
 **What did you try? / Étapes suivies**
 
