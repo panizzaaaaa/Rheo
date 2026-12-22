@@ -30,7 +30,7 @@ Windows and Android are in private testing. Public installers are pending signin
 
 20 places for people with a Windows PC and an Android phone or tablet. Gamers and non-gamers are welcome. Selected participants who complete the test and share honest feedback receive a lifetime Rhéo Pro license for their account. No purchase, rating or positive review required.
 
-[Volunteer for the beta](mailto:contact@uniitt.com?subject=Rheo%20beta) with your Windows and Android versions, device type and intended use. No passwords, license keys or identity documents. Please keep personal information out of public issues.
+[Volunteer for the beta](https://api.uniitt.com/community/) with a verified UNIITT account. The community forum opens after approval. No passwords, license keys or identity documents. Please keep personal information out of public issues.
 
 [Report a problem or suggest an improvement](https://github.com/panizzaaaaa/Rheo/issues/new). Include steps, expected behavior, observed behavior and versions. Send security or account issues privately to [UNIITT support](mailto:contact@uniitt.com).
 
@@ -40,8 +40,8 @@ Windows and Android are in private testing. Public installers are pending signin
 
 Le Hub Windows affiche les températures, la mémoire, la charge du processeur et de la carte graphique ainsi que la vitesse des ventilateurs compatibles. Studio permet de choisir les indicateurs et leur disposition. Sur Android, le tableau de bord se consulte en mode portrait ou paysage après appairage sur le même réseau local.
 
-Les versions Windows et Android sont en test privé. Les liens de téléchargement seront publiés après vérification des signatures et des appareils. Les versions Linux et iPhone sont en développement. La surimpression avancée et le Boost restent en évaluation.
+Les versions Windows et Android sont en test privé. Le forum est réservé aux membres admis. Les liens de téléchargement seront publiés après vérification des signatures et des appareils. Les versions Linux et iPhone sont en développement. La surimpression avancée et le Boost restent en évaluation.
 
 **Bêta fermée · 20 places.** Jeux, création, bureautique ou usage quotidien, tous les profils sont bienvenus. Une licence Rhéo Pro à vie est offerte aux participants retenus qui réalisent le test et partagent un retour, même critique. Aucun achat ni avis public requis.
 
-[Candidature privée](mailto:contact@uniitt.com?subject=Beta%20Rheo) · [Signaler un problème](https://github.com/panizzaaaaa/Rheo/issues/new) · [Découvrir Rhéo](https://uniitt.com/rheo/)
+[Candidature privée](https://api.uniitt.com/community/) · [Signaler un problème](https://github.com/panizzaaaaa/Rheo/issues/new) · [Découvrir Rhéo](https://uniitt.com/rheo/)
