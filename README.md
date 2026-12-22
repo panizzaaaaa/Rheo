@@ -2,7 +2,7 @@
 
 **A PC dashboard on your Android screen.** Keep an eye on temperatures, fan speeds and system load while the main display stays available for games, creative work or everyday tasks.
 
-[Product overview](https://uniitt.com/rheo/en/) · [Présentation en français](https://uniitt.com/rheo/) · [Beta and feedback](#closed-beta) · [Français](#français)
+[Product overview](https://uniitt.com/rheo/en/) · [Présentation en français](https://uniitt.com/rheo/) · [Beta and feedback](#tester-forum) · [Français](#français)
 
 ![Rheo PC Hub on Windows](https://uniitt.com/rheo/hub187-en.png)
 
@@ -24,13 +24,15 @@
 
 ### Availability
 
-Windows and Android are in private testing. Public installers are pending signing and device checks. Download links will appear here after validation. Linux and iPhone versions are in development, with no release date announced. Advanced overlays and fan Boost are still under evaluation.
+**Public beta** · [Windows 202 · EXE](https://github.com/panizzaaaaa/Rheo/releases/download/beta-android199-windows202/Rheo-202-Windows-x64.exe) · [Android 199 · APK](https://github.com/panizzaaaaa/Rheo/releases/download/beta-android199-windows202/Rheo-199-Android.apk) · [SHA-256](https://github.com/panizzaaaaa/Rheo/releases/tag/beta-android199-windows202)
 
-### Closed beta
+The Windows x64 installer has no Authenticode signature. The Android APK is distributed directly outside Google Play. Use a trusted local network and back up your projects before updating. Linux and iPhone versions are in development.
+
+### Tester forum
 
 20 places for people with a Windows PC and an Android phone or tablet. Gamers and non-gamers are welcome. Selected participants who complete the test and share honest feedback receive a lifetime Rheo Pro license for their account. No purchase, rating or positive review required.
 
-[Volunteer for the beta](https://api.uniitt.com/community/) with a verified UNIITT account. The community forum opens after approval. No passwords, license keys or identity documents. Please keep personal information out of public issues.
+[Apply to the tester forum](https://uniitt.com/rheo/community/?lang=en) with a verified UNIITT account. The community forum opens after approval. No passwords, license keys or identity documents. Please keep personal information out of public issues.
 
 [Report a problem or suggest an improvement](https://github.com/panizzaaaaa/Rheo/issues/new). Include steps, expected behavior, observed behavior and versions. Send security or account issues privately to [UNIITT support](mailto:contact@uniitt.com).
 
@@ -40,8 +42,10 @@ Windows and Android are in private testing. Public installers are pending signin
 
 Le Hub Windows affiche les températures, la mémoire, la charge du processeur et de la carte graphique ainsi que la vitesse des ventilateurs compatibles. Studio permet de choisir les indicateurs et leur disposition. Sur Android, le tableau de bord se consulte en mode portrait ou paysage après appairage sur le même réseau local.
 
-Les versions Windows et Android sont en test privé. Le forum est réservé aux membres admis. Les liens de téléchargement seront publiés après vérification des signatures et des appareils. Les versions Linux et iPhone sont en développement. La surimpression avancée et le Boost restent en évaluation.
+**Bêta publique** · [Windows 202 · EXE](https://github.com/panizzaaaaa/Rheo/releases/download/beta-android199-windows202/Rheo-202-Windows-x64.exe) · [Android 199 · APK](https://github.com/panizzaaaaa/Rheo/releases/download/beta-android199-windows202/Rheo-199-Android.apk) · [SHA-256](https://github.com/panizzaaaaa/Rheo/releases/tag/beta-android199-windows202)
 
-**Bêta fermée · 20 places.** Jeux, création, bureautique ou usage quotidien, tous les profils sont bienvenus. Une licence Rheo Pro à vie est offerte aux participants retenus qui réalisent le test et partagent un retour, même critique. Aucun achat ni avis public requis.
+L’installateur Windows x64 est sans signature Authenticode. L’APK Android est distribué hors Google Play. Utilisez un réseau local de confiance et sauvegardez vos projets avant la mise à jour. Les versions Linux et iPhone sont en développement.
 
-[Candidature privée](https://api.uniitt.com/community/) · [Signaler un problème](https://github.com/panizzaaaaa/Rheo/issues/new) · [Découvrir Rheo](https://uniitt.com/rheo/)
+**Forum des testeurs · 20 places.** Jeux, création, bureautique ou usage quotidien, tous les profils sont bienvenus. Une licence Rheo Pro à vie est offerte aux participants retenus qui réalisent le test et partagent un retour, même critique. Aucun achat ni avis public requis.
+
+[Candidature privée](https://uniitt.com/rheo/community/) · [Signaler un problème](https://github.com/panizzaaaaa/Rheo/issues/new) · [Découvrir Rheo](https://uniitt.com/rheo/)
