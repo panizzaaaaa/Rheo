@@ -24,9 +24,9 @@
 
 ### Availability
 
-**Rheo 204** · [Account and plans](https://uniitt.com/rheo/en/#formules) · [Windows 204 · EXE](https://github.com/panizzaaaaa/Rheo/releases/download/rheo-204/Rheo-204-Windows-x64.exe) · [Android 204 · APK](https://github.com/panizzaaaaa/Rheo/releases/download/rheo-204/Rheo-204-Android.apk) · [SHA-256](https://github.com/panizzaaaaa/Rheo/releases/tag/rheo-204)
+**UNIITT Rheo** · [Account and plans](https://uniitt.com/rheo/en/#formules) · [Windows · Microsoft Store](https://apps.microsoft.com/detail/9ndmsn3w9pbn) · [Android 204 · APK](https://github.com/panizzaaaaa/Rheo/releases/download/rheo-204/Rheo-204-Android.apk) · [SHA-256](https://github.com/panizzaaaaa/Rheo/releases/tag/rheo-204)
 
-The Windows x64 installer has no Authenticode signature. The signed Android APK (1.0.2-beta204) is distributed directly outside Google Play. Use a trusted local network and back up your projects before updating. Linux and iPhone versions are in development.
+Install the Windows x64 Hub from Microsoft Store. Google Play and Steam are coming soon. The signed Android APK (1.0.2-beta204) is distributed directly outside Google Play. Use a trusted local network and back up your projects before updating. Linux and iPhone versions are in development.
 
 ### Tester forum
 
@@ -42,9 +42,9 @@ The Windows x64 installer has no Authenticode signature. The signed Android APK 
 
 Le Hub Windows affiche les températures, la mémoire, la charge du processeur et de la carte graphique ainsi que la vitesse des ventilateurs compatibles. Studio permet de choisir les indicateurs et leur disposition. Sur Android, le tableau de bord se consulte en mode portrait ou paysage après appairage sur le même réseau local.
 
-**Rheo 204** · [Compte et formules](https://uniitt.com/rheo/#formules) · [Windows 204 · EXE](https://github.com/panizzaaaaa/Rheo/releases/download/rheo-204/Rheo-204-Windows-x64.exe) · [Android 204 · APK](https://github.com/panizzaaaaa/Rheo/releases/download/rheo-204/Rheo-204-Android.apk) · [SHA-256](https://github.com/panizzaaaaa/Rheo/releases/tag/rheo-204)
+**UNIITT Rheo** · [Compte et formules](https://uniitt.com/rheo/#formules) · [Windows · Microsoft Store](https://apps.microsoft.com/detail/9ndmsn3w9pbn) · [Android 204 · APK](https://github.com/panizzaaaaa/Rheo/releases/download/rheo-204/Rheo-204-Android.apk) · [SHA-256](https://github.com/panizzaaaaa/Rheo/releases/tag/rheo-204)
 
-L’installateur Windows x64 est sans signature Authenticode. L’APK Android signé (1.0.2-beta204) est distribué hors Google Play. Utilisez un réseau local de confiance et sauvegardez vos projets avant la mise à jour. Les versions Linux et iPhone sont en développement.
+Installez le Hub Windows x64 depuis le Microsoft Store. Google Play et Steam arrivent prochainement. L’APK Android signé (1.0.2-beta204) est distribué hors Google Play. Utilisez un réseau local de confiance et sauvegardez vos projets avant la mise à jour. Les versions Linux et iPhone sont en développement.
 
 **Forum des testeurs · 20 places.** Jeux, création, bureautique ou usage quotidien, tous les profils sont bienvenus. Une licence Rheo Pro à vie est offerte aux participants retenus qui réalisent le test et partagent un retour, même critique. Aucun achat ni avis public requis.
 
