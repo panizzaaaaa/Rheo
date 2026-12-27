@@ -1,8 +1,15 @@
-# UNIITT Rheo
+# UNIITT Rheo 1.1
 
-**A PC dashboard on your Android screen.** Keep an eye on temperatures, fan speeds and system load while the main display stays available for games, creative work or everyday tasks.
+**A lightweight PC monitor for Windows and Android.** Track FPS, temperatures, fan speeds and system load in real time. Keep your game in full screen and move your dashboard to a spare phone or tablet.
 
-[Product overview](https://uniitt.com/rheo/en/) · [Présentation en français](https://uniitt.com/rheo/) · [Tester forum](#tester-forum) · [Français](#français)
+| Platform | Direct download | Store |
+| --- | --- | --- |
+| Windows x64 | [Download the web installer (.exe)](https://get.microsoft.com/installer/download/9NDMSN3W9PBN) | [Microsoft Store](https://apps.microsoft.com/detail/9ndmsn3w9pbn) |
+| Android 8+ | [Download the signed APK · 1.1 · 4.31 MB](https://github.com/panizzaaaaa/Rheo/releases/download/rheo-1.1/Rheo-1.1-122-direct.apk) | [Google Play](https://play.google.com/store/apps/details?id=com.uniitt.rheobus.pc) · pending review |
+
+The Microsoft-signed web installer downloads the current Store version and requires internet access. Both Windows options use the same update channel. On Android, install the new APK over the previous GitHub APK to keep your data. If you installed through Google Play, update through Play.
+
+[Latest release and SHA-256](https://github.com/panizzaaaaa/Rheo/releases/latest) · [Guide](https://uniitt.com/rheo/en/) · [Community](https://uniitt.com/rheo/community/?lang=en) · [Français](https://uniitt.com/rheo/)
 
 ![Rheo PC Hub on Windows](https://uniitt.com/rheo/hub187-en.png)
 
@@ -22,11 +29,11 @@
 2. Connect both devices to the same trusted network. Follow the pairing instructions in the Android companion.
 3. Pick a layout and check the values against the Windows display. Sensor availability depends on the PC and its drivers.
 
-### Availability
+### What's new in 1.1
 
-**UNIITT Rheo** · [Account and plans](https://uniitt.com/rheo/en/#formules) · [Windows · Microsoft Store](https://apps.microsoft.com/detail/9ndmsn3w9pbn) · [Android 204 · APK](https://github.com/panizzaaaaa/Rheo/releases/download/rheo-204/Rheo-204-Android.apk) · [SHA-256](https://github.com/panizzaaaaa/Rheo/releases/tag/rheo-204)
+Open your projects and preview themes from the home screen. Use the Windows Hub on its own or pair an Android display. The Android monitor also runs independently in a floating window. Community feedback guides regular updates.
 
-Install the Windows x64 Hub from Microsoft Store. Google Play and Steam are coming soon. The signed Android APK (1.0.2-beta204) is distributed directly outside Google Play. Use a trusted local network and back up your projects before updating. Linux and iPhone versions are in development.
+[Compare Free and Pro](https://uniitt.com/rheo/en/#formules)
 
 ### Tester forum
 
@@ -35,17 +42,3 @@ Install the Windows x64 Hub from Microsoft Store. Google Play and Steam are comi
 [Apply to the tester forum](https://uniitt.com/rheo/community/?lang=en) with a verified UNIITT account. The community forum opens after approval. No passwords, license keys or identity documents. Please keep personal information out of public issues.
 
 [Report a problem or suggest an improvement](https://github.com/panizzaaaaa/Rheo/issues/new). Include steps, expected behavior, observed behavior and versions. Send security or account issues privately to [UNIITT support](mailto:contact@uniitt.com).
-
-## Français
-
-**Gardez les mesures du PC sous les yeux sur un téléphone ou une tablette Android.** Pendant une partie, un rendu vidéo ou une journée de travail, l’écran principal reste disponible.
-
-Le Hub Windows affiche les températures, la mémoire, la charge du processeur et de la carte graphique ainsi que la vitesse des ventilateurs compatibles. Studio permet de choisir les indicateurs et leur disposition. Sur Android, le tableau de bord se consulte en mode portrait ou paysage après appairage sur le même réseau local.
-
-**UNIITT Rheo** · [Compte et formules](https://uniitt.com/rheo/#formules) · [Windows · Microsoft Store](https://apps.microsoft.com/detail/9ndmsn3w9pbn) · [Android 204 · APK](https://github.com/panizzaaaaa/Rheo/releases/download/rheo-204/Rheo-204-Android.apk) · [SHA-256](https://github.com/panizzaaaaa/Rheo/releases/tag/rheo-204)
-
-Installez le Hub Windows x64 depuis le Microsoft Store. Google Play et Steam arrivent prochainement. L’APK Android signé (1.0.2-beta204) est distribué hors Google Play. Utilisez un réseau local de confiance et sauvegardez vos projets avant la mise à jour. Les versions Linux et iPhone sont en développement.
-
-**Forum des testeurs · 20 places.** Jeux, création, bureautique ou usage quotidien, tous les profils sont bienvenus. Une licence Rheo Pro à vie est offerte aux participants retenus qui réalisent le test et partagent un retour, même critique. Aucun achat ni avis public requis.
-
-[Candidature privée](https://uniitt.com/rheo/community/) · [Signaler un problème](https://github.com/panizzaaaaa/Rheo/issues/new) · [Découvrir Rheo](https://uniitt.com/rheo/)
