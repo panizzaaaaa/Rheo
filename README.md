@@ -5,7 +5,7 @@
 | Platform | Direct download | Store |
 | --- | --- | --- |
 | Windows x64 | [Unsigned installer · 1.1.2 · 12.89 MB](https://github.com/panizzaaaaa/Rheo/releases/download/rheo-1.1.2/Rheo-1.1.2-252-Windows-x64.exe) | [Microsoft Store](https://apps.microsoft.com/detail/9ndmsn3w9pbn) |
-| Android 8+ | [Download the signed APK · 1.1.1 · 5.08 MB](https://github.com/panizzaaaaa/Rheo/releases/download/rheo-1.1.1/Rheo-1.1.1-124-direct.apk) | [Google Play](https://play.google.com/store/apps/details?id=com.uniitt.rheobus.pc) · pending review |
+| Android 8+ | [Download the signed APK · 1.1.2 · 5.08 MB](https://github.com/panizzaaaaa/Rheo/releases/download/rheo-1.1.2/Rheo-1.1.2-125-direct.apk) | [Google Play](https://play.google.com/store/apps/details?id=com.uniitt.rheobus.pc) · pending review |
 
 Windows may show an unknown publisher warning for the unsigned installer. If blocked, use the Microsoft Store. For direct updates, quit Rheo and run the new installer. If you installed through the Store, keep using it for updates.
 
@@ -37,9 +37,9 @@ On first opening PC Hub, you can enable FPS and CPU temperature when needed. The
 
 If the monitoring agent fails to start, the Hub retries once. Press Ctrl + Shift + D in the Hub to check its status and see troubleshooting tips.
 
-### What's new in Android 1.1.1
+### Android 1.1.2
 
-The dashboard keeps the last valid FPS reading for up to 750 ms during brief gaps in the same game. Auto mode can show the display refresh rate in Hz when no game is detected.
+Android now shares the version number of PC Hub. The dashboard keeps the last valid FPS reading for up to 750 ms during brief gaps in the same game. Auto mode can show the display refresh rate in Hz when no game is detected.
 
 ### Dashboard and Studio
 
