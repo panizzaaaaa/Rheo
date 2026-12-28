@@ -4,10 +4,12 @@
 
 | Platform | Direct download | Store |
 | --- | --- | --- |
-| Windows x64 | [Download the web installer (.exe)](https://get.microsoft.com/installer/download/9NDMSN3W9PBN) | [Microsoft Store](https://apps.microsoft.com/detail/9ndmsn3w9pbn) |
+| Windows x64 | [Unsigned installer · 1.1.1 · 9.84 MB](https://github.com/panizzaaaaa/Rheo/releases/download/rheo-1.1.1/Rheo-1.1.1-250-Windows-x64.exe) | [Microsoft Store](https://apps.microsoft.com/detail/9ndmsn3w9pbn) |
 | Android 8+ | [Download the signed APK · 1.1.1 · 5.08 MB](https://github.com/panizzaaaaa/Rheo/releases/download/rheo-1.1.1/Rheo-1.1.1-124-direct.apk) | [Google Play](https://play.google.com/store/apps/details?id=com.uniitt.rheobus.pc) · pending review |
 
-The Microsoft-signed web installer downloads the current Store version and requires internet access. Both Windows options use the same update channel. On Android, install the new APK over the previous GitHub APK to keep your data. If you installed through Google Play, update through Play.
+Windows may show an unknown publisher warning for the unsigned installer. If blocked, use the Microsoft Store. For direct updates, quit Rheo and run the new installer. If you installed through the Store, keep using it for updates.
+
+On Android, install the new APK over the previous GitHub APK to keep your data. If you installed through Google Play, update through Play.
 
 [Latest release and SHA-256](https://github.com/panizzaaaaa/Rheo/releases/latest) · [Guide](https://uniitt.com/rheo/en/) · [Community](https://uniitt.com/rheo/community/?lang=en) · [Français](https://uniitt.com/rheo/)
 
@@ -28,6 +30,10 @@ The Microsoft-signed web installer downloads the current Store version and requi
 1. Open PC Hub on Windows and select the readings to display.
 2. Connect both devices to the same trusted network. Follow the pairing instructions in the Android companion.
 3. Pick a layout and check the values against the Windows display. Sensor availability depends on the PC and its drivers.
+
+### What's new in Windows 1.1.1
+
+If the monitoring agent fails to start, the Hub retries once. Press Ctrl + Shift + D in the Hub to check its status and see troubleshooting tips.
 
 ### What's new in Android 1.1.1
 
