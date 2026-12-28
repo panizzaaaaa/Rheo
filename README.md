@@ -1,11 +1,11 @@
-# UNIITT Rheo 1.1
+# UNiiTT Rheo
 
 **A lightweight PC monitor for Windows and Android.** Track FPS, temperatures, fan speeds and system load in real time. Keep your game in full screen and move your dashboard to a spare phone or tablet.
 
 | Platform | Direct download | Store |
 | --- | --- | --- |
 | Windows x64 | [Download the web installer (.exe)](https://get.microsoft.com/installer/download/9NDMSN3W9PBN) | [Microsoft Store](https://apps.microsoft.com/detail/9ndmsn3w9pbn) |
-| Android 8+ | [Download the signed APK · 1.1 · 4.31 MB](https://github.com/panizzaaaaa/Rheo/releases/download/rheo-1.1/Rheo-1.1-122-direct.apk) | [Google Play](https://play.google.com/store/apps/details?id=com.uniitt.rheobus.pc) · pending review |
+| Android 8+ | [Download the signed APK · 1.1.1 · 5.08 MB](https://github.com/panizzaaaaa/Rheo/releases/download/rheo-1.1.1/Rheo-1.1.1-124-direct.apk) | [Google Play](https://play.google.com/store/apps/details?id=com.uniitt.rheobus.pc) · pending review |
 
 The Microsoft-signed web installer downloads the current Store version and requires internet access. Both Windows options use the same update channel. On Android, install the new APK over the previous GitHub APK to keep your data. If you installed through Google Play, update through Play.
 
@@ -29,7 +29,11 @@ The Microsoft-signed web installer downloads the current Store version and requi
 2. Connect both devices to the same trusted network. Follow the pairing instructions in the Android companion.
 3. Pick a layout and check the values against the Windows display. Sensor availability depends on the PC and its drivers.
 
-### What's new in 1.1
+### What's new in Android 1.1.1
+
+The dashboard keeps the last valid FPS reading for up to 750 ms during brief gaps in the same game. Auto mode can show the display refresh rate in Hz when no game is detected.
+
+### Dashboard and Studio
 
 Open your projects and preview themes from the home screen. Use the Windows Hub on its own or pair an Android display. The Android monitor also runs independently in a floating window. Community feedback guides regular updates.
 
