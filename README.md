@@ -4,8 +4,8 @@
 
 | Platform | Direct download | Store |
 | --- | --- | --- |
-| Windows x64 | [Unsigned installer · 1.1.2 · 12.89 MB](https://github.com/panizzaaaaa/Rheo/releases/download/rheo-1.1.2/Rheo-1.1.2-252-Windows-x64.exe) | [Microsoft Store](https://apps.microsoft.com/detail/9ndmsn3w9pbn) |
-| Android 8+ | [Download the signed APK · 1.1.2 · 5.08 MB](https://github.com/panizzaaaaa/Rheo/releases/download/rheo-1.1.2/Rheo-1.1.2-125-direct.apk) | [Google Play](https://play.google.com/store/apps/details?id=com.uniitt.rheobus.pc) · pending review |
+| Windows x64 | [Unsigned installer · 2.0.1 · 13.42 MB](https://github.com/panizzaaaaa/Rheo/releases/download/rheo-2.0.1/Rheo-2.0.1-Windows-x64.exe) | [Microsoft Store](https://apps.microsoft.com/detail/9ndmsn3w9pbn) |
+| Android 8+ | [Download the signed APK · 2.0.1 · 7.34 MB](https://github.com/panizzaaaaa/Rheo/releases/download/rheo-2.0.1/Rheo-2.0.1-127.apk) | [Google Play](https://play.google.com/store/apps/details?id=com.uniitt.rheobus.pc) · pending review |
 
 Windows may show an unknown publisher warning for the unsigned installer. If blocked, use the Microsoft Store. For direct updates, quit Rheo and run the new installer. If you installed through the Store, keep using it for updates.
 
@@ -31,15 +31,11 @@ On Android, install the new APK over the previous GitHub APK to keep your data. 
 2. Connect both devices to the same trusted network. Follow the pairing instructions in the Android companion.
 3. Pick a layout and check the values against the Windows display. Sensor availability depends on the PC and its drivers.
 
-### What's new in Windows 1.1.2
+### What's new in Rheo 2.0.1
 
-On first opening PC Hub, you can enable FPS and CPU temperature when needed. The direct installer includes optional PawnIO 2.2.0. Installing the driver requires administrator approval and may require a restart. The Store edition detects PawnIO installed separately.
+Studio includes 950 designs in 20 collections on Windows and Android. Choose **Add an element → Rheo Elements** to browse offline, customize colors and connect a sensor. The Windows library now adapts to the width of your window.
 
-If the monitoring agent fails to start, the Hub retries once. Press Ctrl + Shift + D in the Hub to check its status and see troubleshooting tips.
-
-### Android 1.1.2
-
-Android now shares the version number of PC Hub. The dashboard keeps the last valid FPS reading for up to 750 ms during brief gaps in the same game. Auto mode can show the display refresh rate in Hz when no game is detected.
+The PC Hub keeps navigation in place when you switch pages. Expand a hardware category to compare current, minimum and maximum readings. The direct installer includes optional PawnIO 2.2.0 for compatible sensors. Driver installation requires administrator approval and may require a restart.
 
 ### Dashboard and Studio
 
