@@ -4,8 +4,8 @@
 
 | Platform | Direct download | Store |
 | --- | --- | --- |
-| Windows x64 | [Unsigned installer · 2.0.1 · 13.42 MB](https://github.com/panizzaaaaa/Rheo/releases/download/rheo-2.0.1/Rheo-2.0.1-Windows-x64.exe) | [Microsoft Store](https://apps.microsoft.com/detail/9ndmsn3w9pbn) |
-| Android 8+ | [Download the signed APK · 2.0.1 · 7.34 MB](https://github.com/panizzaaaaa/Rheo/releases/download/rheo-2.0.1/Rheo-2.0.1-127.apk) | [Google Play](https://play.google.com/store/apps/details?id=com.uniitt.rheobus.pc) · pending review |
+| Windows x64 | [Unsigned installer · 2.0.2 · 13.46 MB](https://github.com/panizzaaaaa/Rheo/releases/download/rheo-2.0.2/Rheo-2.0.2-Windows-x64.exe) | [Microsoft Store](https://apps.microsoft.com/detail/9ndmsn3w9pbn) |
+| Android 8+ | [Download the signed APK · 2.0.2 · 7.36 MB](https://github.com/panizzaaaaa/Rheo/releases/download/rheo-2.0.2/Rheo-2.0.2-128.apk) | [Google Play](https://play.google.com/store/apps/details?id=com.uniitt.rheobus.pc) · pending review |
 
 Windows may show an unknown publisher warning for the unsigned installer. If blocked, use the Microsoft Store. For direct updates, quit Rheo and run the new installer. If you installed through the Store, keep using it for updates.
 
@@ -31,7 +31,9 @@ On Android, install the new APK over the previous GitHub APK to keep your data. 
 2. Connect both devices to the same trusted network. Follow the pairing instructions in the Android companion.
 3. Pick a layout and check the values against the Windows display. Sensor availability depends on the PC and its drivers.
 
-### What's new in Rheo 2.0.1
+### What's new in Rheo 2.0.2
+
+UniDeck adds a shortcut grid in PC Hub and Android Studio. Right-click or long-press a key to edit it. Detach the deck for a second monitor. Paired HTTPS browsers can send preset actions with Pro and permission from the PC for the current session.
 
 Studio includes 950 designs in 20 collections on Windows and Android. Choose **Add an element → Rheo Elements** to browse offline, customize colors and connect a sensor. The Windows library now adapts to the width of your window.
 
