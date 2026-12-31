@@ -4,8 +4,8 @@
 
 | Platform | Direct download | Store |
 | --- | --- | --- |
-| Windows x64 | [Unsigned installer · 2.0.2 · 13.46 MB](https://github.com/panizzaaaaa/Rheo/releases/download/rheo-2.0.2/Rheo-2.0.2-Windows-x64.exe) | [Microsoft Store](https://apps.microsoft.com/detail/9ndmsn3w9pbn) |
-| Android 8+ | [Download the signed APK · 2.0.2 · 7.36 MB](https://github.com/panizzaaaaa/Rheo/releases/download/rheo-2.0.2/Rheo-2.0.2-128.apk) | [Google Play](https://play.google.com/store/apps/details?id=com.uniitt.rheobus.pc) · pending review |
+| Windows x64 | [Unsigned installer · 2.1.1 · 16.14 MB](https://github.com/panizzaaaaa/Rheo/releases/download/rheo-2.1.1/Rheo-2.1.1-Windows-x64.exe) | [Microsoft Store](https://apps.microsoft.com/detail/9ndmsn3w9pbn) |
+| Android 8+ | [Download the signed APK · 2.1.1 · 10.38 MB](https://github.com/panizzaaaaa/Rheo/releases/download/rheo-2.1.1/Rheo-2.1.1-168.apk) | [Google Play](https://play.google.com/store/apps/details?id=com.uniitt.rheobus.pc) · pending review |
 
 Windows may show an unknown publisher warning for the unsigned installer. If blocked, use the Microsoft Store. For direct updates, quit Rheo and run the new installer. If you installed through the Store, keep using it for updates.
 
@@ -31,7 +31,11 @@ On Android, install the new APK over the previous GitHub APK to keep your data. 
 2. Connect both devices to the same trusted network. Follow the pairing instructions in the Android companion.
 3. Pick a layout and check the values against the Windows display. Sensor availability depends on the PC and its drivers.
 
-### What's new in Rheo 2.0.2
+### What's new in Rheo 2.1.1
+
+Android home screen widgets, improved album artwork and playback controls, and multiple floating UniDeck windows on Windows.
+
+### Rheo 2.0.2
 
 UniDeck adds a shortcut grid in PC Hub and Android Studio. Right-click or long-press a key to edit it. Detach the deck for a second monitor. Paired HTTPS browsers can send preset actions with Pro and permission from the PC for the current session.
 
