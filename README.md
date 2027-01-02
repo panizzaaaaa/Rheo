@@ -4,8 +4,8 @@
 
 | Platform | Direct download | Store |
 | --- | --- | --- |
-| Windows x64 | [Unsigned installer · 2.1.1 · 16.14 MB](https://github.com/panizzaaaaa/Rheo/releases/download/rheo-2.1.1/Rheo-2.1.1-Windows-x64.exe) | [Microsoft Store](https://apps.microsoft.com/detail/9ndmsn3w9pbn) |
-| Android 8+ | [Download the signed APK · 2.1.1 · 10.38 MB](https://github.com/panizzaaaaa/Rheo/releases/download/rheo-2.1.1/Rheo-2.1.1-168.apk) | [Google Play](https://play.google.com/store/apps/details?id=com.uniitt.rheobus.pc) · pending review |
+| Windows x64 | [Unsigned installer · 2.1.1 · 54.01 MB](https://github.com/panizzaaaaa/Rheo/releases/download/rheo-2.1.1-343-212/Rheo-2.1.1-Windows-x64.exe) | [Microsoft Store](https://apps.microsoft.com/detail/9ndmsn3w9pbn) |
+| Android 8+ | [Download the signed APK · 2.1.1 · 17.15 MB](https://github.com/panizzaaaaa/Rheo/releases/download/rheo-2.1.1-343-212/Rheo-2.1.1-212.apk) | [Google Play](https://play.google.com/store/apps/details?id=com.uniitt.rheobus.pc) |
 
 Windows may show an unknown publisher warning for the unsigned installer. If blocked, use the Microsoft Store. For direct updates, quit Rheo and run the new installer. If you installed through the Store, keep using it for updates.
 
@@ -13,17 +13,17 @@ On Android, install the new APK over the previous GitHub APK to keep your data. 
 
 [Latest release and SHA-256](https://github.com/panizzaaaaa/Rheo/releases/latest) · [Guide](https://uniitt.com/rheo/en/) · [Community](https://uniitt.com/rheo/community/?lang=en) · [Français](https://uniitt.com/rheo/)
 
-![Rheo PC Hub on Windows](https://uniitt.com/rheo/hub187-en.png)
+![UNiiTT Rheo on Windows, phone and tablet](rheo-devices.png)
 
 ## Windows and Android
 
 | Windows · PC Hub | Android · Companion |
 | --- | --- |
 | Read CPU and GPU load, temperature, memory and fan speeds where supported by the hardware. | Use a spare phone or tablet as a dedicated display over the local network. |
-| Choose a layout in Studio, arrange indicators and preview the result. | Pair with the Windows Hub and view the dashboard in portrait or landscape. |
+| Choose a layout in the editor, arrange indicators and preview the result. | Pair with the Windows Hub and view the dashboard in portrait or landscape. |
 | Switch between a compact view and a detailed dashboard. | Keep useful readings visible during a game, a render or a video call. |
 
-<p align="center"><img width="220" src="https://uniitt.com/rheo/thermal-phone.png" alt="Thermal dashboard on a phone">　<img width="440" src="https://uniitt.com/rheo/aurora-tablet.webp" alt="Aurora dashboard on a tablet"></p>
+
 
 ### Getting started
 
